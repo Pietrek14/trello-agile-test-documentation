@@ -1,0 +1,11 @@
+scrum_template:
+  type: Misc
+  title: Scrum Board Template
+  author: Robin Warren
+  url: https://trello.com/templates/engineering/scrum-board-dFzygb01
+
+dor_and_dod:
+  type: Article
+  title: What Is the Difference Between the Definition of Done (DoD) and the Definition of Ready (DoR)?
+  author: Ciprian Banica
+  url: https://www.scrum.org/resources/blog/what-difference-between-definition-done-dod-and-definition-ready-dor
